@@ -137,7 +137,8 @@ that depend on its API. You may not re-upload it, with or without changes.
 
 The ideas and the design of our APIs are human-made: we come up with the concepts, guide every design decision and implement the code. We use agentic AI as a tool for the following tasks:
 
-- tooling and automation,
+- tooling and automation (including issue monitoring and commit message writing; our changelogs are automatically derived from the commit messages),
+- some of our replies to GitHub issues (these are labeled with "Written by 🤖 Wunder-Bot"),
 - code review,
 - proofreading and writing documentation (code comments, this README and the wiki pages),
 - boilerplate work, including migrating the codebase to new Minecraft versions,
